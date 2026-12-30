@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MountFS</string>
+
+    <string name="explainer">Add a USB drive or a network folder (SMB) and it shows up in the system Files app — and in any app’s file picker — as if it were local storage. Open this app once to set things up; Files does the rest.</string>
+
+    <string name="section_network">Network folders (SMB)</string>
+    <string name="section_usb">USB storage</string>
+    <string name="add_share">Add network folder</string>
+    <string name="refresh_usb">Rescan USB</string>
+    <string name="open_files">Open Files app</string>
+    <string name="remove">Remove</string>
+    <string name="grant_access">Grant access</string>
+
+    <string name="f_name">Display name (optional)</string>
+    <string name="f_host">Host — IP or name (e.g. 192.168.1.62)</string>
+    <string name="f_share">Share name (e.g. media)</string>
+    <string name="f_domain">Domain / workgroup (optional)</string>
+    <string name="f_user">Username (blank = guest)</string>
+    <string name="f_pass">Password</string>
+
+    <string name="limits">Limits in v1: USB drives must be FAT32 (exFAT/NTFS aren’t supported yet). Network shares use SMB2/SMB3. Files stream on demand — nothing is copied to the phone unless an app saves a copy itself.</string>
+</resources>
